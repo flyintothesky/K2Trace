@@ -1,0 +1,7 @@
+<RelationList>
+    <RelationPair>
+        <Class1>DBConvenzione</Class1>
+        <Class2>IDBConvenzione</Class2>
+        <RelationType>implement</RelationType>
+    </RelationPair>
+</RelationList>

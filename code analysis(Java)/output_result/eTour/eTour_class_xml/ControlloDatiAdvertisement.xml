@@ -1,0 +1,32 @@
+<Class>
+    <Id>24</Id>
+    <Package>com.trapan.spg.control.GestioneAdvertisement</Package>
+    <ClassName>ControlloDatiAdvertisement</ClassName>
+    <SuperClass></SuperClass>
+    <SuperInterfaceList>
+        <SuperInterface></SuperInterface>
+    </SuperInterfaceList>
+    <FieldList/>
+    <MethodList>
+        <Method>
+            <MethodName>controlloBanner</MethodName>
+            <ReturnType>boolean</ReturnType>
+            <ParameterList>
+                <ParameterType>BeanBanner</ParameterType>
+            </ParameterList>
+            <ThrowExceptionList>
+                <ExceptionType></ExceptionType>
+            </ThrowExceptionList>
+        </Method>
+        <Method>
+            <MethodName>controlloNews</MethodName>
+            <ReturnType>boolean</ReturnType>
+            <ParameterList>
+                <ParameterType>BeanNews</ParameterType>
+            </ParameterList>
+            <ThrowExceptionList>
+                <ExceptionType></ExceptionType>
+            </ThrowExceptionList>
+        </Method>
+    </MethodList>
+</Class>

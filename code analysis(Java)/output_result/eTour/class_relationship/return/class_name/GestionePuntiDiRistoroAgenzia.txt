@@ -1,0 +1,10 @@
+GestionePuntiDiRistoroAgenzia boolean return
+GestionePuntiDiRistoroAgenzia boolean return
+GestionePuntiDiRistoroAgenzia BeanPuntoDiRistoro return
+GestionePuntiDiRistoroAgenzia boolean return
+GestionePuntiDiRistoroAgenzia BeanPuntoDiRistoro return
+GestionePuntiDiRistoroAgenzia boolean return
+GestionePuntiDiRistoroAgenzia BeanVisitaPR return
+GestionePuntiDiRistoroAgenzia boolean return
+GestionePuntiDiRistoroAgenzia other return
+GestionePuntiDiRistoroAgenzia boolean return

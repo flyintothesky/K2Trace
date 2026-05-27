@@ -1,0 +1,4 @@
+IDBPreferenzeGeneriche BeanPreferenzeGeneriche parameter
+IDBPreferenzeGeneriche BeanPreferenzeGeneriche parameter
+IDBPreferenzeGeneriche int parameter
+IDBPreferenzeGeneriche int parameter

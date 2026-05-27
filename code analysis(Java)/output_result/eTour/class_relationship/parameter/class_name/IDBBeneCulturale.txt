@@ -1,0 +1,9 @@
+IDBBeneCulturale BeanBeneCulturale parameter
+IDBBeneCulturale BeanBeneCulturale parameter
+IDBBeneCulturale int parameter
+IDBBeneCulturale int parameter
+IDBBeneCulturale int parameter
+IDBBeneCulturale PKeyword parameter
+IDBBeneCulturale BeanTag parameter
+IDBBeneCulturale Punto3D parameter
+IDBBeneCulturale double parameter

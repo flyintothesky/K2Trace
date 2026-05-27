@@ -1,0 +1,8 @@
+BeanPiatto int parameter
+BeanPiatto String parameter
+BeanPiatto double parameter
+BeanPiatto int parameter
+BeanPiatto String parameter
+BeanPiatto double parameter
+BeanPiatto int parameter
+BeanPiatto int parameter

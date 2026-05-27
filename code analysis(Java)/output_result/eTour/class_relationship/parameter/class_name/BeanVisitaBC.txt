@@ -1,0 +1,5 @@
+BeanVisitaBC String parameter
+BeanVisitaBC Date parameter
+BeanVisitaBC int parameter
+BeanVisitaBC int parameter
+BeanVisitaBC int parameter

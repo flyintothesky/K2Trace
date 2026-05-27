@@ -1,0 +1,2 @@
+ControlloDatiAdvertisement boolean return
+ControlloDatiAdvertisement boolean return

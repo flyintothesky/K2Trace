@@ -1,0 +1,7 @@
+<RelationList>
+    <RelationPair>
+        <Class1>IGestioneTagOperatoreAgenzia</Class1>
+        <Class2>IGestioneTagComune</Class2>
+        <RelationType>implement</RelationType>
+    </RelationPair>
+</RelationList>

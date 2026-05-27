@@ -1,0 +1,11 @@
+getColumnClass Object parameter
+getColumnClass int parameter
+getColumnClass int parameter
+getColumnClass BeanVisitaBC parameter
+getColumnClass String parameter
+getColumnClass BeanVisitaPR parameter
+getColumnClass String parameter
+getColumnClass pNuovoCommento parameter
+getColumnClass int parameter
+getColumnClass int parameter
+getColumnClass int parameter

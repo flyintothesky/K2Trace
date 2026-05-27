@@ -1,0 +1,16 @@
+<Class>
+    <Id>98</Id>
+    <Package>smos.utility</Package>
+    <ClassName>Utility</ClassName>
+    <SuperClass></SuperClass>
+    <SuperInterfaceList>
+        <SuperInterface></SuperInterface>
+    </SuperInterfaceList>
+    <FieldList>
+        <Field>
+            <FieldName>SLASH</FieldName>
+            <FieldType>char</FieldType>
+        </Field>
+    </FieldList>
+    <MethodList/>
+</Class>

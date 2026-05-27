@@ -1,0 +1,7 @@
+JInternalFrame InternalFrameEvent parameter
+JInternalFrame InternalFrameEvent parameter
+JInternalFrame ActionEvent parameter
+JInternalFrame ActionEvent parameter
+JInternalFrame ActionEvent parameter
+JInternalFrame ActionEvent parameter
+JInternalFrame ListSelectionEvent parameter

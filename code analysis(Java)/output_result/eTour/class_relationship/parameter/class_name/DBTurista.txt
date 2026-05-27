@@ -1,0 +1,9 @@
+DBTurista int parameter
+DBTurista int parameter
+DBTurista int parameter
+DBTurista int parameter
+DBTurista int parameter
+DBTurista BeanTurista parameter
+DBTurista BeanTurista parameter
+DBTurista String parameter
+DBTurista int parameter

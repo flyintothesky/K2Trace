@@ -1,0 +1,7 @@
+<RelationList>
+    <RelationPair>
+        <Class1>DBBeneCulturale</Class1>
+        <Class2>IDBBeneCulturale</Class2>
+        <RelationType>implement</RelationType>
+    </RelationPair>
+</RelationList>

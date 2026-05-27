@@ -1,0 +1,7 @@
+ElencoCategorie float return
+ElencoCategorie float[] return
+ElencoCategorie boolean return
+ElencoCategorie boolean return
+ElencoCategorie void return
+ElencoCategorie void return
+ElencoCategorie String return

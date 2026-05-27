@@ -1,0 +1,8 @@
+Punto3D double return
+Punto3D void return
+Punto3D double return
+Punto3D void return
+Punto3D double return
+Punto3D void return
+Punto3D double return
+Punto3D Punto3D return

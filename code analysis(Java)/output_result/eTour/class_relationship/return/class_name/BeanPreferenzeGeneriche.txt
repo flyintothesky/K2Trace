@@ -1,0 +1,10 @@
+BeanPreferenzeGeneriche int return
+BeanPreferenzeGeneriche void return
+BeanPreferenzeGeneriche String return
+BeanPreferenzeGeneriche void return
+BeanPreferenzeGeneriche String return
+BeanPreferenzeGeneriche void return
+BeanPreferenzeGeneriche int return
+BeanPreferenzeGeneriche int return
+BeanPreferenzeGeneriche void return
+BeanPreferenzeGeneriche void return

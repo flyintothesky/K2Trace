@@ -1,0 +1,3 @@
+TAGTableModel long attribute
+TAGTableModel String[] attribute
+TAGTableModel Vector attribute

@@ -1,0 +1,3 @@
+GestionePuntiDiRistoroComune BeanPuntoDiRistoro return
+GestionePuntiDiRistoroComune String[] return
+GestionePuntiDiRistoroComune Integer return

@@ -1,0 +1,7 @@
+<RelationList>
+    <RelationPair>
+        <Class1>LimitedDocument</Class1>
+        <Class2>BadLocationException</Class2>
+        <RelationType>exception</RelationType>
+    </RelationPair>
+</RelationList>

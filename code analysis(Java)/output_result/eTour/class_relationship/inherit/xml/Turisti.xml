@@ -1,0 +1,7 @@
+<RelationList>
+    <RelationPair>
+        <Class1>JInternalFrame</Class1>
+        <Class2>Tourists</Class2>
+        <RelationType>inherit</RelationType>
+    </RelationPair>
+</RelationList>

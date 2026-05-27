@@ -1,0 +1,7 @@
+<RelationList>
+    <RelationPair>
+        <Class1>Punto3DRenderer</Class1>
+        <Class2>TableCellRenderer</Class2>
+        <RelationType>implement</RelationType>
+    </RelationPair>
+</RelationList>

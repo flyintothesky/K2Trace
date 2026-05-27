@@ -1,0 +1,4 @@
+DBConnessionePool String attribute
+DBConnessionePool String attribute
+DBConnessionePool List attribute
+DBConnessionePool Connection attribute

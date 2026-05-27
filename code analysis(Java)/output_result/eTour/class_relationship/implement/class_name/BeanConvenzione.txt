@@ -1,0 +1,1 @@
+BeanConvenzione Serializable implement

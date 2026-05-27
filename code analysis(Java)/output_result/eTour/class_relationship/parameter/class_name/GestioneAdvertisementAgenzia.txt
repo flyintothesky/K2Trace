@@ -1,0 +1,7 @@
+GestioneAdvertisementAgenzia int parameter
+GestioneAdvertisementAgenzia SQLException parameter
+GestioneAdvertisementAgenzia BeanNews parameter
+GestioneAdvertisementAgenzia SQLException parameter
+GestioneAdvertisementAgenzia BeanNews parameter
+GestioneAdvertisementAgenzia SQLException parameter
+GestioneAdvertisementAgenzia SQLException parameter

@@ -1,0 +1,9 @@
+ElencoCategorie String parameter
+ElencoCategorie String parameter
+ElencoCategorie String parameter
+ElencoCategorie star parameter
+ElencoCategorie String parameter
+ElencoCategorie star parameter
+ElencoCategorie String parameter
+ElencoCategorie float[] parameter
+ElencoCategorie float parameter

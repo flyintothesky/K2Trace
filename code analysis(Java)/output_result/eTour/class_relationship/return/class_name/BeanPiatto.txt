@@ -1,0 +1,8 @@
+BeanPiatto String return
+BeanPiatto void return
+BeanPiatto double return
+BeanPiatto void return
+BeanPiatto int return
+BeanPiatto int return
+BeanPiatto void return
+BeanPiatto void return

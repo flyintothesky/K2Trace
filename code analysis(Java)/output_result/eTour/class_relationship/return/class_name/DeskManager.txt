@@ -1,0 +1,17 @@
+DeskManager void return
+DeskManager void return
+DeskManager void return
+DeskManager void return
+DeskManager void return
+DeskManager void return
+DeskManager iconifiedFrames.iterator return
+DeskManager iconificati.next return
+DeskManager void return
+DeskManager void return
+DeskManager void return
+DeskManager void return
+DeskManager copia.iterator return
+DeskManager void return
+DeskManager void return
+DeskManager void return
+DeskManager void return

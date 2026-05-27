@@ -1,0 +1,3 @@
+GestioneBeniCulturaliAgenzia int parameter
+GestioneBeniCulturaliAgenzia BeanBeneCulturale parameter
+GestioneBeniCulturaliAgenzia BeanBeneCulturale parameter

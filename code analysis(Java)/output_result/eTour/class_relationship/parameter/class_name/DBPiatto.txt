@@ -1,0 +1,6 @@
+DBPiatto int parameter
+DBPiatto DBConnessionePool.ottieniConnessione parameter
+DBPiatto BeanPiatto parameter
+DBPiatto DBConnessionePool.ottieniConnessione parameter
+DBPiatto int parameter
+DBPiatto DBConnessionePool.ottieniConnessione parameter

@@ -1,0 +1,10 @@
+BeanNews Date return
+BeanNews void return
+BeanNews Date return
+BeanNews void return
+BeanNews String return
+BeanNews void return
+BeanNews int return
+BeanNews void return
+BeanNews int return
+BeanNews void return

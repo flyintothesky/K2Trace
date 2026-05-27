@@ -1,0 +1,5 @@
+IRicerca int return
+IRicerca BeanBeneCulturale[] return
+IRicerca BeanPuntoDiRistoro[] return
+IRicerca int return
+IRicerca int return

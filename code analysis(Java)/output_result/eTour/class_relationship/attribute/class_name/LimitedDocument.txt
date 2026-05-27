@@ -1,0 +1,2 @@
+LimitedDocument long attribute
+LimitedDocument int attribute

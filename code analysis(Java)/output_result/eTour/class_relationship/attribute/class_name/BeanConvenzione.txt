@@ -1,0 +1,8 @@
+BeanConvenzione long attribute
+BeanConvenzione int attribute
+BeanConvenzione int attribute
+BeanConvenzione Date attribute
+BeanConvenzione Date attribute
+BeanConvenzione double attribute
+BeanConvenzione boolean attribute
+BeanConvenzione int attribute

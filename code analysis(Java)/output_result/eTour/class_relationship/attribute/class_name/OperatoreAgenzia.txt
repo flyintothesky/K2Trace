@@ -1,0 +1,5 @@
+OperatoreAgenzia String attribute
+OperatoreAgenzia String attribute
+OperatoreAgenzia Date attribute
+OperatoreAgenzia void attribute
+OperatoreAgenzia String attribute

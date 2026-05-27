@@ -1,0 +1,27 @@
+<RelationList>
+    <RelationPair>
+        <Class1>GestionePuntiDiRistoroComune</Class1>
+        <Class2>long</Class2>
+        <RelationType>attribute</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>GestionePuntiDiRistoroComune</Class1>
+        <Class2>IDBPuntoDiRistoro</Class2>
+        <RelationType>attribute</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>GestionePuntiDiRistoroComune</Class1>
+        <Class2>IDBTag</Class2>
+        <RelationType>attribute</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>GestionePuntiDiRistoroComune</Class1>
+        <Class2>IDBVisitaPR</Class2>
+        <RelationType>attribute</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>GestionePuntiDiRistoroComune</Class1>
+        <Class2>IDBTurista</Class2>
+        <RelationType>attribute</RelationType>
+    </RelationPair>
+</RelationList>

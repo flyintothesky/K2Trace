@@ -1,0 +1,12 @@
+<RelationList>
+    <RelationPair>
+        <Class1>Category</Class1>
+        <Class2>NullPointerException</Class2>
+        <RelationType>exception</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>Category</Class1>
+        <Class2>NullPointerException</Class2>
+        <RelationType>exception</RelationType>
+    </RelationPair>
+</RelationList>

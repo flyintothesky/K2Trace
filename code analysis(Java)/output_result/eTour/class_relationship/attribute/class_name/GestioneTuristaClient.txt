@@ -1,0 +1,9 @@
+GestioneTuristaClient long attribute
+GestioneTuristaClient Private attribute
+GestioneTuristaClient Private attribute
+GestioneTuristaClient Private attribute
+GestioneTuristaClient Private attribute
+GestioneTuristaClient Private attribute
+GestioneTuristaClient visitatiPR attribute
+GestioneTuristaClient Private attribute
+GestioneTuristaClient Private attribute

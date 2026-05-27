@@ -1,0 +1,7 @@
+<RelationList>
+    <RelationPair>
+        <Class1>PRNode</Class1>
+        <Class2>DefaultMutableTreeNode</Class2>
+        <RelationType>inherit</RelationType>
+    </RelationPair>
+</RelationList>

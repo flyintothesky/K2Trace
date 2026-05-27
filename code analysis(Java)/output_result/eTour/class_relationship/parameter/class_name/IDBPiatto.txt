@@ -1,0 +1,4 @@
+IDBPiatto BeanPiatto parameter
+IDBPiatto BeanPiatto parameter
+IDBPiatto int parameter
+IDBPiatto int parameter

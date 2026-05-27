@@ -1,0 +1,7 @@
+<RelationList>
+    <RelationPair>
+        <Class1>GestioneBeniCulturaliAgenzia</Class1>
+        <Class2>IGestioneBeniCulturaliAgenzia</Class2>
+        <RelationType>implement</RelationType>
+    </RelationPair>
+</RelationList>

@@ -1,0 +1,4 @@
+Category long attribute
+Category String attribute
+Category Hashtable attribute
+Category string attribute

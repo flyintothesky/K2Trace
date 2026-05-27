@@ -1,0 +1,6 @@
+BeanMenu String return
+BeanMenu void return
+BeanMenu int return
+BeanMenu int return
+BeanMenu void return
+BeanMenu void return

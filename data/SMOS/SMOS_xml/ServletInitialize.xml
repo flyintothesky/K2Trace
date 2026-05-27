@@ -1,0 +1,31 @@
+<Class>
+    <Id>48</Id>
+    <Package>smos.application</Package>
+    <ClassName>ServletInitialize</ClassName>
+    <SuperClass>HttpServlet</SuperClass>
+    <SuperInterfaceList>
+        <SuperInterface></SuperInterface>
+    </SuperInterfaceList>
+    <FieldList>
+        <Field>
+            <FieldName>serialVersionUID</FieldName>
+            <FieldType>long</FieldType>
+        </Field>
+        <Field>
+            <FieldName>config</FieldName>
+            <FieldType>ServletConfig</FieldType>
+        </Field>
+    </FieldList>
+    <MethodList>
+        <Method>
+            <MethodName>init</MethodName>
+            <ReturnType>void</ReturnType>
+            <ParameterList>
+                <ParameterType>ServletConfig</ParameterType>
+            </ParameterList>
+            <ThrowExceptionList>
+                <ExceptionType>ServletException</ExceptionType>
+            </ThrowExceptionList>
+        </Method>
+    </MethodList>
+</Class>

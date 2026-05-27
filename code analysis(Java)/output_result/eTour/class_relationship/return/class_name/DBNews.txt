@@ -1,0 +1,4 @@
+DBNews boolean return
+DBNews boolean return
+DBNews boolean return
+DBNews void return

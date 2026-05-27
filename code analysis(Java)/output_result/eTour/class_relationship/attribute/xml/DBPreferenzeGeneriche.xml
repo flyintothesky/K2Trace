@@ -1,0 +1,7 @@
+<RelationList>
+    <RelationPair>
+        <Class1>DBPreferenzeGeneriche</Class1>
+        <Class2>Constructor</Class2>
+        <RelationType>attribute</RelationType>
+    </RelationPair>
+</RelationList>

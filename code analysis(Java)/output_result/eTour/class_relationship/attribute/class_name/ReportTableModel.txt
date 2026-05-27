@@ -1,0 +1,3 @@
+ReportTableModel long attribute
+ReportTableModel String[] attribute
+ReportTableModel Vector attribute

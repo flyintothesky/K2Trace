@@ -1,0 +1,2 @@
+IDBOperatoreAgenzia SQLException exception
+IDBOperatoreAgenzia SQLException exception

@@ -1,0 +1,6 @@
+BeanTag String return
+BeanTag void return
+BeanTag String return
+BeanTag void return
+BeanTag int return
+BeanTag void return

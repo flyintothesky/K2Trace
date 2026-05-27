@@ -1,0 +1,1 @@
+GestioneBeniCulturaliAgenzia GestioneBeniCulturaliComune inherit

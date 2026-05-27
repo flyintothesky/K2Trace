@@ -1,0 +1,6 @@
+BeanBanner String return
+BeanBanner void return
+BeanBanner int return
+BeanBanner int return
+BeanBanner void return
+BeanBanner void return

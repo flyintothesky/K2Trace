@@ -1,0 +1,26 @@
+<Class>
+    <Id>97</Id>
+    <Package>smos.storage</Package>
+    <ClassName>UserTest</ClassName>
+    <SuperClass></SuperClass>
+    <SuperInterfaceList>
+        <SuperInterface></SuperInterface>
+    </SuperInterfaceList>
+    <FieldList/>
+    <MethodList>
+        <Method>
+            <MethodName>main</MethodName>
+            <ReturnType>void</ReturnType>
+            <ParameterList>
+                <ParameterType>String[]</ParameterType>
+            </ParameterList>
+            <ThrowExceptionList>
+                <ExceptionType>SQLException</ExceptionType>
+                <ExceptionType>EntityNotFoundException</ExceptionType>
+                <ExceptionType>ConnectionException</ExceptionType>
+                <ExceptionType>InvalidValueException</ExceptionType>
+                <ExceptionType>MandatoryFieldException</ExceptionType>
+            </ThrowExceptionList>
+        </Method>
+    </MethodList>
+</Class>

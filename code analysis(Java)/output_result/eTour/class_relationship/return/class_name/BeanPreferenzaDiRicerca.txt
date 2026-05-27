@@ -1,0 +1,4 @@
+BeanPreferenzaDiRicerca String return
+BeanPreferenzaDiRicerca void return
+BeanPreferenzaDiRicerca int return
+BeanPreferenzaDiRicerca void return

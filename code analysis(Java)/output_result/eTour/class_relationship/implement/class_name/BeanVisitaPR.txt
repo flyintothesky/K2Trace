@@ -1,0 +1,1 @@
+BeanVisitaPR Serializable implement

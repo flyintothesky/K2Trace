@@ -1,0 +1,10 @@
+BeanVisitaPR int parameter
+BeanVisitaPR int parameter
+BeanVisitaPR String parameter
+BeanVisitaPR int parameter
+BeanVisitaPR Date parameter
+BeanVisitaPR String parameter
+BeanVisitaPR Date parameter
+BeanVisitaPR int parameter
+BeanVisitaPR int parameter
+BeanVisitaPR int parameter

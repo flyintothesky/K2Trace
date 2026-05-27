@@ -1,0 +1,1 @@
+BeanPuntoDiRistoro Serializable implement

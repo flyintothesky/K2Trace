@@ -1,0 +1,22 @@
+<RelationList>
+    <RelationPair>
+        <Class1>News</Class1>
+        <Class2>InternalFrameEvent</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>News</Class1>
+        <Class2>Registry</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>News</Class1>
+        <Class2>ActionEvent</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>News</Class1>
+        <Class2>ActionEvent</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+</RelationList>

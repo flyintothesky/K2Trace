@@ -1,0 +1,27 @@
+<RelationList>
+    <RelationPair>
+        <Class1>IRicerca</Class1>
+        <Class2>Constants</Class2>
+        <RelationType>attribute</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>IRicerca</Class1>
+        <Class2>the</Class2>
+        <RelationType>attribute</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>IRicerca</Class1>
+        <Class2>of</Class2>
+        <RelationType>attribute</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>IRicerca</Class1>
+        <Class2>byte</Class2>
+        <RelationType>attribute</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>IRicerca</Class1>
+        <Class2>byte</Class2>
+        <RelationType>attribute</RelationType>
+    </RelationPair>
+</RelationList>

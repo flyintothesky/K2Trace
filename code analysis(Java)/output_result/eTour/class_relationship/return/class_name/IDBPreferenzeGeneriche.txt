@@ -1,0 +1,4 @@
+IDBPreferenzeGeneriche boolean return
+IDBPreferenzeGeneriche boolean return
+IDBPreferenzeGeneriche boolean return
+IDBPreferenzeGeneriche BeanPreferenzeGeneriche return

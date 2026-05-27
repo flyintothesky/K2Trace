@@ -1,0 +1,11 @@
+<Class>
+    <Id>94</Id>
+    <Package>smos.storage</Package>
+    <ClassName>TestRegister</ClassName>
+    <SuperClass></SuperClass>
+    <SuperInterfaceList>
+        <SuperInterface></SuperInterface>
+    </SuperInterfaceList>
+    <FieldList/>
+    <MethodList/>
+</Class>

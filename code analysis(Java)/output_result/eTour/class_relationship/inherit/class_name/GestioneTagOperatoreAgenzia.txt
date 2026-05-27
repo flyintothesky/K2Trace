@@ -1,0 +1,1 @@
+GestioneTagOperatoreAgenzia GestioneTagComune inherit

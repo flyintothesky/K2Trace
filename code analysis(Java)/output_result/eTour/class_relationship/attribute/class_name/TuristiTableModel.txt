@@ -1,0 +1,2 @@
+TuristiTableModel String[] attribute
+TuristiTableModel Vector attribute

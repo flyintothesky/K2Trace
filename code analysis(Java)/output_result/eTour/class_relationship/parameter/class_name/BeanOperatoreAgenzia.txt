@@ -1,0 +1,10 @@
+BeanOperatoreAgenzia int parameter
+BeanOperatoreAgenzia String parameter
+BeanOperatoreAgenzia String parameter
+BeanOperatoreAgenzia PCognome parameter
+BeanOperatoreAgenzia String parameter
+BeanOperatoreAgenzia String parameter
+BeanOperatoreAgenzia String parameter
+BeanOperatoreAgenzia String parameter
+BeanOperatoreAgenzia String parameter
+BeanOperatoreAgenzia int parameter

@@ -1,0 +1,4 @@
+IDBConvenzione BeanConvenzione parameter
+IDBConvenzione BeanConvenzione parameter
+IDBConvenzione int parameter
+IDBConvenzione int parameter

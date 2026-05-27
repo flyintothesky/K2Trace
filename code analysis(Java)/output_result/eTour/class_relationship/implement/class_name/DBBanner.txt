@@ -1,0 +1,1 @@
+DBBanner IDBBanner implement

@@ -1,0 +1,4 @@
+DBNews int parameter
+DBNews BeanNews parameter
+DBNews BeanNews parameter
+DBNews int parameter

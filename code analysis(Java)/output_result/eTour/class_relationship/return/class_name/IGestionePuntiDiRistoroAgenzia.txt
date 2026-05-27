@@ -1,0 +1,8 @@
+DiRistoroAgenzia boolean return
+DiRistoroAgenzia boolean return
+DiRistoroAgenzia BeanPuntoDiRistoro return
+DiRistoroAgenzia boolean return
+DiRistoroAgenzia BeanVisitaPR return
+DiRistoroAgenzia boolean return
+DiRistoroAgenzia boolean return
+DiRistoroAgenzia boolean return

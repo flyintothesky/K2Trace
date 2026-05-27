@@ -1,0 +1,17 @@
+<RelationList>
+    <RelationPair>
+        <Class1>GestionePuntiDiRistoroComune</Class1>
+        <Class2>BeanPuntoDiRistoro</Class2>
+        <RelationType>return</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>GestionePuntiDiRistoroComune</Class1>
+        <Class2>String[]</Class2>
+        <RelationType>return</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>GestionePuntiDiRistoroComune</Class1>
+        <Class2>Integer</Class2>
+        <RelationType>return</RelationType>
+    </RelationPair>
+</RelationList>

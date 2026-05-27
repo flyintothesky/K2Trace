@@ -1,0 +1,4 @@
+JPanel Dimension attribute
+JPanel JLabel attribute
+JPanel JButton attribute
+JPanel JPanel attribute

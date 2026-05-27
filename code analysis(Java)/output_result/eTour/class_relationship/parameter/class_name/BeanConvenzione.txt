@@ -1,0 +1,14 @@
+BeanConvenzione int parameter
+BeanConvenzione int parameter
+BeanConvenzione Date parameter
+BeanConvenzione Date parameter
+BeanConvenzione double parameter
+BeanConvenzione boolean parameter
+BeanConvenzione int parameter
+BeanConvenzione boolean parameter
+BeanConvenzione Date parameter
+BeanConvenzione Date parameter
+BeanConvenzione int parameter
+BeanConvenzione double parameter
+BeanConvenzione int parameter
+BeanConvenzione int parameter

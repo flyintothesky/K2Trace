@@ -1,0 +1,10 @@
+DBPreferenzeGeneriche parameterspublic return
+DBPreferenzeGeneriche boolean return
+DBPreferenzeGeneriche database return
+DBPreferenzeGeneriche boolean return
+DBPreferenzeGeneriche database return
+DBPreferenzeGeneriche boolean return
+DBPreferenzeGeneriche database return
+DBPreferenzeGeneriche BeanPreferenzeGeneriche return
+DBPreferenzeGeneriche database return
+DBPreferenzeGeneriche was return

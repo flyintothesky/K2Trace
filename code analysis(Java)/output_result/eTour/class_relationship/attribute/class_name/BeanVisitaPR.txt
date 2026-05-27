@@ -1,0 +1,6 @@
+BeanVisitaPR long attribute
+BeanVisitaPR int attribute
+BeanVisitaPR int attribute
+BeanVisitaPR String attribute
+BeanVisitaPR int attribute
+BeanVisitaPR Date attribute

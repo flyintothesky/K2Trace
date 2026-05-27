@@ -1,0 +1,6 @@
+DBTag int parameter
+DBTag BeanTag parameter
+DBTag BeanTag parameter
+DBTag int parameter
+DBTag int parameter
+DBTag int parameter

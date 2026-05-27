@@ -1,0 +1,4 @@
+IGestioneTuristiAgenzia boolean return
+IGestioneTuristiAgenzia boolean return
+IGestioneTuristiAgenzia boolean return
+IGestioneTuristiAgenzia BeanTurista return

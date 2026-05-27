@@ -1,0 +1,6 @@
+BeanOperatoreAgenzia long attribute
+BeanOperatoreAgenzia int attribute
+BeanOperatoreAgenzia String attribute
+BeanOperatoreAgenzia String attribute
+BeanOperatoreAgenzia String attribute
+BeanOperatoreAgenzia String attribute

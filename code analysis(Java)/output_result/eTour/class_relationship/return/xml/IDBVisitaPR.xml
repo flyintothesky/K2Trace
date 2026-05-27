@@ -1,0 +1,17 @@
+<RelationList>
+    <RelationPair>
+        <Class1>IDBVisitaPR</Class1>
+        <Class2>boolean</Class2>
+        <RelationType>return</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>IDBVisitaPR</Class1>
+        <Class2>boolean</Class2>
+        <RelationType>return</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>IDBVisitaPR</Class1>
+        <Class2>BeanVisitaPR</Class2>
+        <RelationType>return</RelationType>
+    </RelationPair>
+</RelationList>

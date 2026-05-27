@@ -1,0 +1,11 @@
+ElencoCategorie long attribute
+ElencoCategorie Hashtable attribute
+ElencoCategorie string attribute
+ElencoCategorie hash attribute
+ElencoCategorie that attribute
+ElencoCategorie Hashtable attribute
+ElencoCategorie string attribute
+ElencoCategorie hash attribute
+ElencoCategorie that attribute
+ElencoCategorie contains attribute
+ElencoCategorie maximum attribute

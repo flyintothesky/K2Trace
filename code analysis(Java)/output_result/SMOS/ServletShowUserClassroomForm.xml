@@ -1,0 +1,16 @@
+<Class>
+    <Id>82</Id>
+    <Package>smos.application.userManagement</Package>
+    <ClassName>ServletShowUserClassroomForm</ClassName>
+    <SuperClass>HttpServlet</SuperClass>
+    <SuperInterfaceList>
+        <SuperInterface></SuperInterface>
+    </SuperInterfaceList>
+    <FieldList>
+        <Field>
+            <FieldName>serialVersionUID</FieldName>
+            <FieldType>long</FieldType>
+        </Field>
+    </FieldList>
+    <MethodList/>
+</Class>

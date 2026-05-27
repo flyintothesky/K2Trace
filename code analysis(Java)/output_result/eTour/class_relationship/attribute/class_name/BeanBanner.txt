@@ -1,0 +1,4 @@
+BeanBanner long attribute
+BeanBanner int attribute
+BeanBanner int attribute
+BeanBanner String attribute

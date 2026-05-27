@@ -1,0 +1,27 @@
+<Class>
+    <Id>100</Id>
+    <Package>unisa.gps.etour.gui.operatoreagenzia.tables</Package>
+    <ClassName>Punto3DRenderer</ClassName>
+    <SuperClass></SuperClass>
+    <SuperInterfaceList>
+        <SuperInterface>TableCellRenderer</SuperInterface>
+    </SuperInterfaceList>
+    <FieldList/>
+    <MethodList>
+        <Method>
+            <MethodName>getTableCellRendererComponent</MethodName>
+            <ReturnType>Component</ReturnType>
+            <ParameterList>
+                <ParameterType>JTable</ParameterType>
+                <ParameterType>Object</ParameterType>
+                <ParameterType>boolean</ParameterType>
+                <ParameterType>boolean</ParameterType>
+                <ParameterType>int</ParameterType>
+                <ParameterType>int</ParameterType>
+            </ParameterList>
+            <ThrowExceptionList>
+                <ExceptionType></ExceptionType>
+            </ThrowExceptionList>
+        </Method>
+    </MethodList>
+</Class>

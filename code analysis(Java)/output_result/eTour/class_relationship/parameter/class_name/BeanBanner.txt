@@ -1,0 +1,6 @@
+BeanBanner int parameter
+BeanBanner String parameter
+BeanBanner int parameter
+BeanBanner String parameter
+BeanBanner int parameter
+BeanBanner int parameter

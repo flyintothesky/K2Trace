@@ -1,0 +1,1 @@
+TuristiTableModel AbstractTableModel inherit

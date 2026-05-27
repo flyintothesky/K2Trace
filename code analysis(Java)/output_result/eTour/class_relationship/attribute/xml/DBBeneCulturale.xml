@@ -1,0 +1,12 @@
+<RelationList>
+    <RelationPair>
+        <Class1>DBBeneCulturale</Class1>
+        <Class2>ArrayList</Class2>
+        <RelationType>attribute</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>DBBeneCulturale</Class1>
+        <Class2>BeanBeneCulturale</Class2>
+        <RelationType>attribute</RelationType>
+    </RelationPair>
+</RelationList>

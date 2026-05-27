@@ -1,0 +1,6 @@
+BeanVisitaBC long attribute
+BeanVisitaBC int attribute
+BeanVisitaBC int attribute
+BeanVisitaBC String attribute
+BeanVisitaBC int attribute
+BeanVisitaBC Date attribute

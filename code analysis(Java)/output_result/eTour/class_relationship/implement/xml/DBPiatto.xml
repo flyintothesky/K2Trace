@@ -1,0 +1,7 @@
+<RelationList>
+    <RelationPair>
+        <Class1>DBPiatto</Class1>
+        <Class2>IDBPiatto</Class2>
+        <RelationType>implement</RelationType>
+    </RelationPair>
+</RelationList>

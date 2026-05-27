@@ -1,0 +1,7 @@
+<RelationList>
+    <RelationPair>
+        <Class1>Punto3DRenderer</Class1>
+        <Class2>Component</Class2>
+        <RelationType>return</RelationType>
+    </RelationPair>
+</RelationList>

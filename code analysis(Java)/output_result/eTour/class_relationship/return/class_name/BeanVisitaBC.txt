@@ -1,0 +1,10 @@
+BeanVisitaBC String return
+BeanVisitaBC void return
+BeanVisitaBC Date return
+BeanVisitaBC void return
+BeanVisitaBC int return
+BeanVisitaBC void return
+BeanVisitaBC int return
+BeanVisitaBC void return
+BeanVisitaBC int return
+BeanVisitaBC void return

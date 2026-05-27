@@ -1,0 +1,6 @@
+Fuzzy float parameter
+Fuzzy float parameter
+Fuzzy String parameter
+Fuzzy string parameter
+Fuzzy float parameter
+Fuzzy Category parameter

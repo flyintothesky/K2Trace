@@ -1,0 +1,8 @@
+BeanNews String parameter
+BeanNews Date parameter
+BeanNews Date parameter
+BeanNews Date parameter
+BeanNews Date parameter
+BeanNews String parameter
+BeanNews int parameter
+BeanNews int parameter

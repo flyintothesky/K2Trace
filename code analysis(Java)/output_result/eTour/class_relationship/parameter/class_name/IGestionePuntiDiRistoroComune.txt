@@ -1,0 +1,5 @@
+IGestionePuntiDiRistoroComune int parameter
+IGestionePuntiDiRistoroComune int parameter
+IGestionePuntiDiRistoroComune int parameter
+IGestionePuntiDiRistoroComune int parameter
+IGestionePuntiDiRistoroComune BeanVisitaPR parameter

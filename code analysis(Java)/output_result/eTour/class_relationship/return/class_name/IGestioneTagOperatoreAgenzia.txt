@@ -1,0 +1,4 @@
+IGestioneTagOperatoreAgenzia boolean return
+IGestioneTagOperatoreAgenzia boolean return
+IGestioneTagOperatoreAgenzia boolean return
+IGestioneTagOperatoreAgenzia BeanTag return

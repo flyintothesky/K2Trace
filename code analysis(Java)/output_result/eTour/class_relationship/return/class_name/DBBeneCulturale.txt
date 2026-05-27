@@ -1,0 +1,7 @@
+DBBeneCulturale boolean return
+DBBeneCulturale boolean return
+DBBeneCulturale boolean return
+DBBeneCulturale BeanBeneCulturale return
+DBBeneCulturale int return
+DBBeneCulturale int return
+DBBeneCulturale BeanBeneCulturale return

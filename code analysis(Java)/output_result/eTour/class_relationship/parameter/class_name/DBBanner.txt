@@ -1,0 +1,6 @@
+DBBanner int parameter
+DBBanner BeanBanner parameter
+DBBanner BeanBanner parameter
+DBBanner int parameter
+DBBanner int parameter
+DBBanner int parameter

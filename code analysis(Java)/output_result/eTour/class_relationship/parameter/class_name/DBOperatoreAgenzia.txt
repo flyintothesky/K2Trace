@@ -1,0 +1,4 @@
+DBOperatoreAgenzia String parameter
+DBOperatoreAgenzia DBConnessionePool.ottieniConnessione parameter
+DBOperatoreAgenzia BeanOperatoreAgenzia parameter
+DBOperatoreAgenzia DBConnessionePool.ottieniConnessione parameter

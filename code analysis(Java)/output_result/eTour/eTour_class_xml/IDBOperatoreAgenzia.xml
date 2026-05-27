@@ -1,0 +1,32 @@
+<Class>
+    <Id>68</Id>
+    <Package>unisa.gps.etour.repository</Package>
+    <ClassName>IDBOperatoreAgenzia</ClassName>
+    <SuperClass></SuperClass>
+    <SuperInterfaceList>
+        <SuperInterface></SuperInterface>
+    </SuperInterfaceList>
+    <FieldList/>
+    <MethodList>
+        <Method>
+            <MethodName>ottieniOperatoreAgenzia</MethodName>
+            <ReturnType>BeanOperatoreAgenzia</ReturnType>
+            <ParameterList>
+                <ParameterType>String</ParameterType>
+            </ParameterList>
+            <ThrowExceptionList>
+                <ExceptionType>SQLException</ExceptionType>
+            </ThrowExceptionList>
+        </Method>
+        <Method>
+            <MethodName>modificaPassword</MethodName>
+            <ReturnType>boolean</ReturnType>
+            <ParameterList>
+                <ParameterType>BeanOperatoreAgenzia</ParameterType>
+            </ParameterList>
+            <ThrowExceptionList>
+                <ExceptionType>SQLException</ExceptionType>
+            </ThrowExceptionList>
+        </Method>
+    </MethodList>
+</Class>

@@ -1,0 +1,1 @@
+BannerRenderer DefaultTreeCellRenderer inherit

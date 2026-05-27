@@ -1,0 +1,22 @@
+<RelationList>
+    <RelationPair>
+        <Class1>DBOperatoreAgenzia</Class1>
+        <Class2>String</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>DBOperatoreAgenzia</Class1>
+        <Class2>DBConnessionePool.ottieniConnessione</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>DBOperatoreAgenzia</Class1>
+        <Class2>BeanOperatoreAgenzia</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>DBOperatoreAgenzia</Class1>
+        <Class2>DBConnessionePool.ottieniConnessione</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+</RelationList>

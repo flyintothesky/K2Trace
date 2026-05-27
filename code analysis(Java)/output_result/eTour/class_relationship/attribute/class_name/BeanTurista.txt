@@ -1,0 +1,16 @@
+BeanTurista long attribute
+BeanTurista int attribute
+BeanTurista String attribute
+BeanTurista String attribute
+BeanTurista String attribute
+BeanTurista String attribute
+BeanTurista String attribute
+BeanTurista String attribute
+BeanTurista String attribute
+BeanTurista String attribute
+BeanTurista String attribute
+BeanTurista String attribute
+BeanTurista String attribute
+BeanTurista Date attribute
+BeanTurista Date attribute
+BeanTurista boolean attribute

@@ -1,0 +1,17 @@
+BeanBeneCulturale long attribute
+BeanBeneCulturale int attribute
+BeanBeneCulturale int attribute
+BeanBeneCulturale String attribute
+BeanBeneCulturale String attribute
+BeanBeneCulturale String attribute
+BeanBeneCulturale String attribute
+BeanBeneCulturale String attribute
+BeanBeneCulturale String attribute
+BeanBeneCulturale String attribute
+BeanBeneCulturale String attribute
+BeanBeneCulturale String attribute
+BeanBeneCulturale Punto3D attribute
+BeanBeneCulturale Date attribute
+BeanBeneCulturale Date attribute
+BeanBeneCulturale double attribute
+BeanBeneCulturale double attribute

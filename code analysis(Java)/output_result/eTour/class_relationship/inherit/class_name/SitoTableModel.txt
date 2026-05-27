@@ -1,0 +1,1 @@
+SitoTableModel AbstractTableModel inherit

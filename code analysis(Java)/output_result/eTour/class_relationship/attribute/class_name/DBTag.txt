@@ -1,0 +1,2 @@
+DBTag ArrayList attribute
+DBTag BeanTag attribute

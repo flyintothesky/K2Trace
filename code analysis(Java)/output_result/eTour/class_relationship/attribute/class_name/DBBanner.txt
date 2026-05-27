@@ -1,0 +1,1 @@
+DBBanner int attribute

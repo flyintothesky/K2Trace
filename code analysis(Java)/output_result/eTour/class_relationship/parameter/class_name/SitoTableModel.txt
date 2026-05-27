@@ -1,0 +1,7 @@
+SitoTableModel BeanPuntoDiRistoro[] parameter
+SitoTableModel Punto3D parameter
+SitoTableModel BeanBeneCulturale[] parameter
+SitoTableModel Punto3D parameter
+SitoTableModel int parameter
+SitoTableModel int parameter
+SitoTableModel int parameter

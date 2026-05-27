@@ -1,0 +1,3 @@
+TestCase NewsTableModel attribute
+TestCase Private attribute
+TestCase Private attribute

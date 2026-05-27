@@ -1,0 +1,17 @@
+BeanPuntoDiRistoro long attribute
+BeanPuntoDiRistoro int attribute
+BeanPuntoDiRistoro int attribute
+BeanPuntoDiRistoro double attribute
+BeanPuntoDiRistoro String attribute
+BeanPuntoDiRistoro String attribute
+BeanPuntoDiRistoro String attribute
+BeanPuntoDiRistoro String attribute
+BeanPuntoDiRistoro String attribute
+BeanPuntoDiRistoro String attribute
+BeanPuntoDiRistoro String attribute
+BeanPuntoDiRistoro String attribute
+BeanPuntoDiRistoro String attribute
+BeanPuntoDiRistoro Private attribute
+BeanPuntoDiRistoro Date attribute
+BeanPuntoDiRistoro Date attribute
+BeanPuntoDiRistoro String attribute

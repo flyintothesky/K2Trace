@@ -1,0 +1,4 @@
+IDBVisitaBC BeanVisitaBC parameter
+IDBVisitaBC BeanVisitaBC parameter
+IDBVisitaBC int parameter
+IDBVisitaBC int parameter

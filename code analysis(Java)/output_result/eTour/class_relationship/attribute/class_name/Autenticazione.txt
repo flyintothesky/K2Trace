@@ -1,0 +1,3 @@
+Authentication long attribute
+Authentication DBTurista attribute
+Authentication BeanTurista attribute

@@ -1,0 +1,3 @@
+IGestioneBeniCulturaliComune GestioneBeniCulturaliComune attribute
+IGestioneBeniCulturaliComune IGestioneBeniCulturaliComune attribute
+IGestioneBeniCulturaliComune Registry attribute

@@ -1,0 +1,5 @@
+JPanel void return
+JPanel ImageIcon return
+JPanel File return
+JPanel boolean return
+JPanel String return

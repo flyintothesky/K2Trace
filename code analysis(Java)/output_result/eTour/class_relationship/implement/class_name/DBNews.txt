@@ -1,0 +1,1 @@
+DBNews IDBNews implement

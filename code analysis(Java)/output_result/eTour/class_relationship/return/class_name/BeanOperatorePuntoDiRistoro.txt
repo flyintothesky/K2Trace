@@ -1,0 +1,14 @@
+BeanOperatorePuntoDiRistoro String return
+BeanOperatorePuntoDiRistoro void return
+BeanOperatorePuntoDiRistoro String return
+BeanOperatorePuntoDiRistoro void return
+BeanOperatorePuntoDiRistoro String return
+BeanOperatorePuntoDiRistoro void return
+BeanOperatorePuntoDiRistoro String return
+BeanOperatorePuntoDiRistoro void return
+BeanOperatorePuntoDiRistoro String return
+BeanOperatorePuntoDiRistoro void return
+BeanOperatorePuntoDiRistoro int return
+BeanOperatorePuntoDiRistoro void return
+BeanOperatorePuntoDiRistoro int return
+BeanOperatorePuntoDiRistoro void return

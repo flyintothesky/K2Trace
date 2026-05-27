@@ -1,0 +1,7 @@
+getColumnClass boolean return
+getColumnClass void return
+getColumnClass void return
+getColumnClass void return
+getColumnClass void return
+getColumnClass int[] return
+getColumnClass int[] return

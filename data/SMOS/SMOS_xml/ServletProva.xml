@@ -1,0 +1,16 @@
+<Class>
+    <Id>62</Id>
+    <Package>smos.application.teachingManagement</Package>
+    <ClassName>ServletProva</ClassName>
+    <SuperClass>HttpServlet</SuperClass>
+    <SuperInterfaceList>
+        <SuperInterface></SuperInterface>
+    </SuperInterfaceList>
+    <FieldList>
+        <Field>
+            <FieldName>serialVersionUID</FieldName>
+            <FieldType>long</FieldType>
+        </Field>
+    </FieldList>
+    <MethodList/>
+</Class>

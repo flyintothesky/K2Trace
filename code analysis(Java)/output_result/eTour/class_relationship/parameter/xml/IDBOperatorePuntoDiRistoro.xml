@@ -1,0 +1,17 @@
+<RelationList>
+    <RelationPair>
+        <Class1>IDBOperatorePuntoDiRistoro</Class1>
+        <Class2>BeanOperatorePuntoDiRistoro</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>IDBOperatorePuntoDiRistoro</Class1>
+        <Class2>BeanOperatorePuntoDiRistoro</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>IDBOperatorePuntoDiRistoro</Class1>
+        <Class2>int</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+</RelationList>

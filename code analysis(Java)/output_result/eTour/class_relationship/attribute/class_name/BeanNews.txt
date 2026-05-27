@@ -1,0 +1,6 @@
+BeanNews String attribute
+BeanNews Date attribute
+BeanNews Date attribute
+BeanNews int attribute
+BeanNews int attribute
+BeanNews long attribute

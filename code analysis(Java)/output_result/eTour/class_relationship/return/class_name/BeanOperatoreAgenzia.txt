@@ -1,0 +1,10 @@
+BeanOperatoreAgenzia String return
+BeanOperatoreAgenzia void return
+BeanOperatoreAgenzia String return
+BeanOperatoreAgenzia void return
+BeanOperatoreAgenzia String return
+BeanOperatoreAgenzia void return
+BeanOperatoreAgenzia String return
+BeanOperatoreAgenzia void return
+BeanOperatoreAgenzia void return
+BeanOperatoreAgenzia int return

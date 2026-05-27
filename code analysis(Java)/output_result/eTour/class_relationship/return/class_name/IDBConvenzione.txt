@@ -1,0 +1,5 @@
+IDBConvenzione boolean return
+IDBConvenzione boolean return
+IDBConvenzione boolean return
+IDBConvenzione BeanConvenzione return
+IDBConvenzione BeanConvenzione return

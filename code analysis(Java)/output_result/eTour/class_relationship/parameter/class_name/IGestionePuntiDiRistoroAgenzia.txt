@@ -1,0 +1,5 @@
+DiRistoroAgenzia BeanPuntoDiRistoro parameter
+DiRistoroAgenzia int parameter
+DiRistoroAgenzia int parameter
+DiRistoroAgenzia BeanConvenzione parameter
+DiRistoroAgenzia BeanPuntoDiRistoro parameter

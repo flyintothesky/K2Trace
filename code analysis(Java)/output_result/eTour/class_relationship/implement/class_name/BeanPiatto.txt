@@ -1,0 +1,1 @@
+BeanPiatto Serializable implement

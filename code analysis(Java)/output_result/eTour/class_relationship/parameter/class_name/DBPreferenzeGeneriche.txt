@@ -1,0 +1,4 @@
+DBPreferenzeGeneriche int parameter
+DBPreferenzeGeneriche BeanPreferenzeGeneriche parameter
+DBPreferenzeGeneriche BeanPreferenzeGeneriche parameter
+DBPreferenzeGeneriche int parameter

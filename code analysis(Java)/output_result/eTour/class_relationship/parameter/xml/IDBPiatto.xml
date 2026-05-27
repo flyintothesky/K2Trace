@@ -1,0 +1,22 @@
+<RelationList>
+    <RelationPair>
+        <Class1>IDBPiatto</Class1>
+        <Class2>BeanPiatto</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>IDBPiatto</Class1>
+        <Class2>BeanPiatto</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>IDBPiatto</Class1>
+        <Class2>int</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>IDBPiatto</Class1>
+        <Class2>int</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+</RelationList>

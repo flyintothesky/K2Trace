@@ -1,0 +1,6 @@
+CostantiGlobali int attribute
+CostantiGlobali int attribute
+CostantiGlobali int attribute
+CostantiGlobali String attribute
+CostantiGlobali String attribute
+CostantiGlobali long attribute

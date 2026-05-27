@@ -1,0 +1,5 @@
+MediaVotiRenderer JTable parameter
+MediaVotiRenderer Object parameter
+MediaVotiRenderer boolean parameter
+MediaVotiRenderer boolean parameter
+MediaVotiRenderer int parameter

@@ -1,0 +1,8 @@
+IDBPreferenzeDiRicerca BeanPreferenzaDiRicerca parameter
+IDBPreferenzeDiRicerca int parameter
+IDBPreferenzeDiRicerca int parameter
+IDBPreferenzeDiRicerca int parameter
+IDBPreferenzeDiRicerca int parameter
+IDBPreferenzeDiRicerca int parameter
+IDBPreferenzeDiRicerca int parameter
+IDBPreferenzeDiRicerca int parameter

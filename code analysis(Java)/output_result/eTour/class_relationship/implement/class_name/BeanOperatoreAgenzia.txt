@@ -1,0 +1,1 @@
+BeanOperatoreAgenzia Serializable implement

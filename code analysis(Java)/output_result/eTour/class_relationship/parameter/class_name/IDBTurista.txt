@@ -1,0 +1,13 @@
+IDBTurista BeanTurista parameter
+IDBTurista BeanTurista parameter
+IDBTurista int parameter
+IDBTurista String parameter
+IDBTurista int parameter
+IDBTurista int parameter
+IDBTurista int parameter
+IDBTurista int parameter
+IDBTurista String parameter
+IDBTurista boolean parameter
+IDBTurista int parameter
+IDBTurista int parameter
+IDBTurista int parameter

@@ -1,0 +1,5 @@
+IDBBeneCulturale boolean return
+IDBBeneCulturale boolean return
+IDBBeneCulturale boolean return
+IDBBeneCulturale BeanBeneCulturale return
+IDBBeneCulturale int return

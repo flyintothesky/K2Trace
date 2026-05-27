@@ -1,0 +1,7 @@
+<RelationList>
+    <RelationPair>
+        <Class1>DBConnessionePool</Class1>
+        <Class2>Connection</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+</RelationList>

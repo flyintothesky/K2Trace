@@ -1,0 +1,1 @@
+BeanBeneCulturale Serializable implement

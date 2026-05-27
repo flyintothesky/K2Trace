@@ -1,0 +1,15 @@
+DeskManager AComponent parameter
+DeskManager int parameter
+DeskManager int parameter
+DeskManager JInternalFrame parameter
+DeskManager JInternalFrame parameter
+DeskManager JInternalFrame parameter
+DeskManager JInternalFrame parameter
+DeskManager JDesktopPane parameter
+DeskManager JDesktopPane parameter
+DeskManager JInternalFrame[] parameter
+DeskManager Point parameter
+DeskManager JDesktopPane parameter
+DeskManager JDesktopPane parameter
+DeskManager JDesktopPane parameter
+DeskManager ActionEvent parameter

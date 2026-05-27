@@ -1,0 +1,5 @@
+DBConvenzione boolean return
+DBConvenzione boolean return
+DBConvenzione boolean return
+DBConvenzione BeanConvenzione return
+DBConvenzione void return

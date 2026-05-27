@@ -1,0 +1,6 @@
+DBConvenzione SQLException exception
+DBConvenzione SQLExceptionreturn exception
+DBConvenzione SQLException exception
+DBConvenzione SQLException exception
+DBConvenzione SQLException exception
+DBConvenzione SQLExceptionreturn exception

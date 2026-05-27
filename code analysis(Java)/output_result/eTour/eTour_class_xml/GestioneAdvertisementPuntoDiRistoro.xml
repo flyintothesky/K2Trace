@@ -1,0 +1,27 @@
+<Class>
+    <Id>51</Id>
+    <Package>unisa.gps.etour.control.GestioneAdvertisement</Package>
+    <ClassName>GestioneAdvertisementPuntoDiRistoro</ClassName>
+    <SuperClass>GestioneAdvertisement</SuperClass>
+    <SuperInterfaceList>
+        <SuperInterface>IGestioneAdvertisementPuntoDiRistoro</SuperInterface>
+    </SuperInterfaceList>
+    <FieldList>
+        <Field>
+            <FieldName>serialVersionUID</FieldName>
+            <FieldType>long</FieldType>
+        </Field>
+    </FieldList>
+    <MethodList>
+        <Method>
+            <MethodName>GestioneAdvertisementPuntoDiRistoro</MethodName>
+            <ReturnType></ReturnType>
+            <ParameterList>
+                <ParameterType></ParameterType>
+            </ParameterList>
+            <ThrowExceptionList>
+                <ExceptionType>RemoteException</ExceptionType>
+            </ThrowExceptionList>
+        </Method>
+    </MethodList>
+</Class>

@@ -1,0 +1,4 @@
+BeanTag long attribute
+BeanTag int attribute
+BeanTag String attribute
+BeanTag String attribute

@@ -1,0 +1,9 @@
+IRicerca int parameter
+IRicerca pParoleChiave parameter
+IRicerca int[] parameter
+IRicerca double parameter
+IRicerca int parameter
+IRicerca Punto3D parameter
+IRicerca pTipologiaSito parameter
+IRicerca int parameter
+IRicerca int parameter

@@ -1,0 +1,4 @@
+BeanPreferenzaDiRicerca int parameter
+BeanPreferenzaDiRicerca String parameter
+BeanPreferenzaDiRicerca String parameter
+BeanPreferenzaDiRicerca int parameter

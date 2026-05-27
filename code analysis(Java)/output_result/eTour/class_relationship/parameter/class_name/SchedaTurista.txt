@@ -1,0 +1,9 @@
+SchedaTurista tourism parameter
+SchedaTurista BeanTurista parameter
+SchedaTurista boolean parameter
+SchedaTurista InternalFrameEvent parameter
+SchedaTurista ActionEvent parameter
+SchedaTurista ActionEvent parameter
+SchedaTurista ActionEvent parameter
+SchedaTurista ActionEvent parameter
+SchedaTurista ActionEvent parameter

@@ -1,0 +1,2 @@
+TuristiTableModel BeanTurista parameter
+TuristiTableModel int parameter

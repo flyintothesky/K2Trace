@@ -1,0 +1,5 @@
+ReportTableModel BeanBeneCulturale[] parameter
+ReportTableModel BeanPuntoDiRistoro[] parameter
+ReportTableModel int parameter
+ReportTableModel int parameter
+ReportTableModel int parameter

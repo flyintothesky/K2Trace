@@ -1,0 +1,4 @@
+TuristiTableModel int return
+TuristiTableModel int return
+TuristiTableModel String return
+TuristiTableModel Object return

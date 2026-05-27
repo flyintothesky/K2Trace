@@ -1,0 +1,12 @@
+<RelationList>
+    <RelationPair>
+        <Class1>ControlloDatiAdvertisement</Class1>
+        <Class2>BeanBanner</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>ControlloDatiAdvertisement</Class1>
+        <Class2>BeanNews</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+</RelationList>

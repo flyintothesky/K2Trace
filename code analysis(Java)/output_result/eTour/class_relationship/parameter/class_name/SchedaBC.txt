@@ -1,0 +1,14 @@
+SchedaBC Beniculturali parameter
+SchedaBC InternalFrameEvent parameter
+SchedaBC InternalFrameEvent parameter
+SchedaBC Beniculturali parameter
+SchedaBC BeanBeneCulturale parameter
+SchedaBC boolean parameter
+SchedaBC InternalFrameEvent parameter
+SchedaBC InternalFrameEvent parameter
+SchedaBC ChangeEvent parameter
+SchedaBC ActionEvent parameter
+SchedaBC ActionEvent parameter
+SchedaBC ActionEvent parameter
+SchedaBC ActionEvent parameter
+SchedaBC int parameter

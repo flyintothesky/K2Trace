@@ -1,0 +1,3 @@
+IDBOperatorePuntoDiRistoro BeanOperatorePuntoDiRistoro parameter
+IDBOperatorePuntoDiRistoro BeanOperatorePuntoDiRistoro parameter
+IDBOperatorePuntoDiRistoro int parameter

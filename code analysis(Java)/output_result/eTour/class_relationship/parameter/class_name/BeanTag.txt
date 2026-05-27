@@ -1,0 +1,6 @@
+BeanTag int parameter
+BeanTag Phnom parameter
+BeanTag String parameter
+BeanTag String parameter
+BeanTag String parameter
+BeanTag int parameter

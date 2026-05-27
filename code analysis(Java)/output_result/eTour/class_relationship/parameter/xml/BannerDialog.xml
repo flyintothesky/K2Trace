@@ -1,0 +1,12 @@
+<RelationList>
+    <RelationPair>
+        <Class1>JPanel</Class1>
+        <Class2>ImageIcon</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>JPanel</Class1>
+        <Class2>File</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+</RelationList>

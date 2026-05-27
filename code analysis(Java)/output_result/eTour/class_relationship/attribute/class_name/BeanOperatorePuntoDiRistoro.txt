@@ -1,0 +1,8 @@
+BeanOperatorePuntoDiRistoro int attribute
+BeanOperatorePuntoDiRistoro String attribute
+BeanOperatorePuntoDiRistoro String attribute
+BeanOperatorePuntoDiRistoro String attribute
+BeanOperatorePuntoDiRistoro String attribute
+BeanOperatorePuntoDiRistoro String attribute
+BeanOperatorePuntoDiRistoro int attribute
+BeanOperatorePuntoDiRistoro long attribute

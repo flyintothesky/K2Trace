@@ -1,0 +1,4 @@
+IDBOperatorePuntoDiRistoro boolean return
+IDBOperatorePuntoDiRistoro boolean return
+IDBOperatorePuntoDiRistoro boolean return
+IDBOperatorePuntoDiRistoro BeanOperatorePuntoDiRistoro return

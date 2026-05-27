@@ -1,0 +1,4 @@
+BeanMenu long attribute
+BeanMenu int attribute
+BeanMenu String attribute
+BeanMenu int attribute

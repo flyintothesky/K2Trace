@@ -1,0 +1,5 @@
+GestionePuntiDiRistoroComune long attribute
+GestionePuntiDiRistoroComune IDBPuntoDiRistoro attribute
+GestionePuntiDiRistoroComune IDBTag attribute
+GestionePuntiDiRistoroComune IDBVisitaPR attribute
+GestionePuntiDiRistoroComune IDBTurista attribute

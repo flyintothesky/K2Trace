@@ -1,0 +1,10 @@
+BeanVisitaPR String return
+BeanVisitaPR void return
+BeanVisitaPR Date return
+BeanVisitaPR void return
+BeanVisitaPR int return
+BeanVisitaPR void return
+BeanVisitaPR int return
+BeanVisitaPR void return
+BeanVisitaPR int return
+BeanVisitaPR void return

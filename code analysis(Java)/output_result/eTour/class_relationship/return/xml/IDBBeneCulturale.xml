@@ -1,0 +1,27 @@
+<RelationList>
+    <RelationPair>
+        <Class1>IDBBeneCulturale</Class1>
+        <Class2>boolean</Class2>
+        <RelationType>return</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>IDBBeneCulturale</Class1>
+        <Class2>boolean</Class2>
+        <RelationType>return</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>IDBBeneCulturale</Class1>
+        <Class2>boolean</Class2>
+        <RelationType>return</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>IDBBeneCulturale</Class1>
+        <Class2>BeanBeneCulturale</Class2>
+        <RelationType>return</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>IDBBeneCulturale</Class1>
+        <Class2>int</Class2>
+        <RelationType>return</RelationType>
+    </RelationPair>
+</RelationList>

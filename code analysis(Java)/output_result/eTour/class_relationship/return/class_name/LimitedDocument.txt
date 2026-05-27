@@ -1,0 +1,2 @@
+LimitedDocument void return
+LimitedDocument what return

@@ -1,0 +1,22 @@
+<RelationList>
+    <RelationPair>
+        <Class1>JPanel</Class1>
+        <Class2>Dimension</Class2>
+        <RelationType>attribute</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>JPanel</Class1>
+        <Class2>JLabel</Class2>
+        <RelationType>attribute</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>JPanel</Class1>
+        <Class2>JButton</Class2>
+        <RelationType>attribute</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>JPanel</Class1>
+        <Class2>JPanel</Class2>
+        <RelationType>attribute</RelationType>
+    </RelationPair>
+</RelationList>

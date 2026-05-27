@@ -1,0 +1,2 @@
+IDBOperatoreAgenzia BeanOperatoreAgenzia return
+IDBOperatoreAgenzia boolean return

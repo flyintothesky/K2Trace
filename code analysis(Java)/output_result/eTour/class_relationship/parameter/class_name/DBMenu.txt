@@ -1,0 +1,11 @@
+DBMenu int parameter
+DBMenu DBConnessionePool.ottieniConnessione parameter
+DBMenu BeanMenu parameter
+DBMenu DBConnessionePool.ottieniConnessione parameter
+DBMenu BeanMenu parameter
+DBMenu DBConnessionePool.ottieniConnessione parameter
+DBMenu int parameter
+DBMenu DBConnessionePool.ottieniConnessione parameter
+DBMenu int parameter
+DBMenu String parameter
+DBMenu DBConnessionePool.ottieniConnessione parameter

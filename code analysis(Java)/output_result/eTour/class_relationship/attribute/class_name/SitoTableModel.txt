@@ -1,0 +1,4 @@
+SitoTableModel String[] attribute
+SitoTableModel Object[][] attribute
+SitoTableModel Punto3D attribute
+SitoTableModel Punto3D attribute

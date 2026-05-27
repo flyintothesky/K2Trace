@@ -1,0 +1,32 @@
+<Class>
+    <Id>25</Id>
+    <Package>unisa.gps.etour.control.GestioneBeniCulturali</Package>
+    <ClassName>ControlloVisiteBeniCulturali</ClassName>
+    <SuperClass></SuperClass>
+    <SuperInterfaceList>
+        <SuperInterface></SuperInterface>
+    </SuperInterfaceList>
+    <FieldList/>
+    <MethodList>
+        <Method>
+            <MethodName>controllaDatiVisitaBeneCulturale</MethodName>
+            <ReturnType>boolean</ReturnType>
+            <ParameterList>
+                <ParameterType>BeanVisitaBC</ParameterType>
+            </ParameterList>
+            <ThrowExceptionList>
+                <ExceptionType></ExceptionType>
+            </ThrowExceptionList>
+        </Method>
+        <Method>
+            <MethodName>controllaDatiNulli</MethodName>
+            <ReturnType>boolean</ReturnType>
+            <ParameterList>
+                <ParameterType>BeanVisitaBC</ParameterType>
+            </ParameterList>
+            <ThrowExceptionList>
+                <ExceptionType></ExceptionType>
+            </ThrowExceptionList>
+        </Method>
+    </MethodList>
+</Class>

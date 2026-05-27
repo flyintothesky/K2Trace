@@ -1,0 +1,7 @@
+<RelationList>
+    <RelationPair>
+        <Class1>DBPreferenzeGeneriche</Class1>
+        <Class2>IDBPreferenzeGeneriche</Class2>
+        <RelationType>implement</RelationType>
+    </RelationPair>
+</RelationList>

@@ -1,0 +1,1 @@
+SchedaTurista JInternalFrame inherit

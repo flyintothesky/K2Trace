@@ -1,0 +1,7 @@
+<RelationList>
+    <RelationPair>
+        <Class1>DBPuntoDiRistoro</Class1>
+        <Class2>IDBPuntoDiRistoro</Class2>
+        <RelationType>implement</RelationType>
+    </RelationPair>
+</RelationList>

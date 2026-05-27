@@ -1,0 +1,32 @@
+<RelationList>
+    <RelationPair>
+        <Class1>Fuzzy</Class1>
+        <Class2>float</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>Fuzzy</Class1>
+        <Class2>float</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>Fuzzy</Class1>
+        <Class2>String</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>Fuzzy</Class1>
+        <Class2>string</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>Fuzzy</Class1>
+        <Class2>float</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>Fuzzy</Class1>
+        <Class2>Category</Class2>
+        <RelationType>parameter</RelationType>
+    </RelationPair>
+</RelationList>

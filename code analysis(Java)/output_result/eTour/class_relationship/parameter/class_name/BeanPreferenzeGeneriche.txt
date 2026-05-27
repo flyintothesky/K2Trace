@@ -1,0 +1,10 @@
+BeanPreferenzeGeneriche int parameter
+BeanPreferenzeGeneriche int parameter
+BeanPreferenzeGeneriche String parameter
+BeanPreferenzeGeneriche PTema parameter
+BeanPreferenzeGeneriche int parameter
+BeanPreferenzeGeneriche int parameter
+BeanPreferenzeGeneriche String parameter
+BeanPreferenzeGeneriche String parameter
+BeanPreferenzeGeneriche int parameter
+BeanPreferenzeGeneriche int parameter

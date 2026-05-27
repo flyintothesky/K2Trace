@@ -1,0 +1,2 @@
+JPanel ImageIcon parameter
+JPanel File parameter

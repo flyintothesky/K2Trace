@@ -1,0 +1,11 @@
+JInternalFrame InternalFrameEvent parameter
+JInternalFrame Registry parameter
+JInternalFrame ActionEvent parameter
+JInternalFrame ActionEvent parameter
+JInternalFrame ActionEvent parameter
+JInternalFrame ListSelectionEvent parameter
+JInternalFrame KeyEvent parameter
+JInternalFrame ActionEvent parameter
+JInternalFrame BeanBeneCulturale parameter
+JInternalFrame boolean parameter
+JInternalFrame boolean parameter

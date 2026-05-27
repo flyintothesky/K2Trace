@@ -1,0 +1,6 @@
+IGestioneTuristiAgenzia int parameter
+IGestioneTuristiAgenzia int parameter
+IGestioneTuristiAgenzia int parameter
+IGestioneTuristiAgenzia boolean parameter
+IGestioneTuristiAgenzia int parameter
+IGestioneTuristiAgenzia int parameter

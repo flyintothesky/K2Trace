@@ -1,0 +1,7 @@
+<RelationList>
+    <RelationPair>
+        <Class1>DBMenu</Class1>
+        <Class2>IDBMenu</Class2>
+        <RelationType>implement</RelationType>
+    </RelationPair>
+</RelationList>

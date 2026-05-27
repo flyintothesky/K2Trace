@@ -1,0 +1,14 @@
+BeanConvenzione boolean return
+BeanConvenzione void return
+BeanConvenzione Date return
+BeanConvenzione void return
+BeanConvenzione Date return
+BeanConvenzione void return
+BeanConvenzione int return
+BeanConvenzione void return
+BeanConvenzione double return
+BeanConvenzione void return
+BeanConvenzione int return
+BeanConvenzione int return
+BeanConvenzione void return
+BeanConvenzione void return

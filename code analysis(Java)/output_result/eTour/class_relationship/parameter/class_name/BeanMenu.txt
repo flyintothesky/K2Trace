@@ -1,0 +1,6 @@
+BeanMenu int parameter
+BeanMenu String parameter
+BeanMenu int parameter
+BeanMenu String parameter
+BeanMenu int parameter
+BeanMenu int parameter

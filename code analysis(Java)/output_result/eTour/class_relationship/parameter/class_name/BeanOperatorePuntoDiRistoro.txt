@@ -1,0 +1,14 @@
+BeanOperatorePuntoDiRistoro int parameter
+BeanOperatorePuntoDiRistoro Phnom parameter
+BeanOperatorePuntoDiRistoro String parameter
+BeanOperatorePuntoDiRistoro PUsername parameter
+BeanOperatorePuntoDiRistoro String parameter
+BeanOperatorePuntoDiRistoro String parameter
+BeanOperatorePuntoDiRistoro int parameter
+BeanOperatorePuntoDiRistoro String parameter
+BeanOperatorePuntoDiRistoro String parameter
+BeanOperatorePuntoDiRistoro String parameter
+BeanOperatorePuntoDiRistoro String parameter
+BeanOperatorePuntoDiRistoro String parameter
+BeanOperatorePuntoDiRistoro int parameter
+BeanOperatorePuntoDiRistoro int parameter

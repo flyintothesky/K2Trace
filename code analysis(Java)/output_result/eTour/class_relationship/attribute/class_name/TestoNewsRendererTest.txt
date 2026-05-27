@@ -1,0 +1,4 @@
+TestCase Private attribute
+TestCase Private attribute
+TestCase Private attribute
+TestCase JTable attribute

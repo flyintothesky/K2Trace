@@ -1,0 +1,2 @@
+DBOperatoreAgenzia BeanOperatoreAgenzia return
+DBOperatoreAgenzia boolean return

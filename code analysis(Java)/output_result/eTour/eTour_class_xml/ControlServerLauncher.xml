@@ -1,0 +1,35 @@
+<Class>
+    <Id>26</Id>
+    <Package>unisa.gps.etour.control</Package>
+    <ClassName>IGestioneBeniCulturaliComune</ClassName>
+    <SuperClass></SuperClass>
+    <SuperInterfaceList>
+        <SuperInterface></SuperInterface>
+    </SuperInterfaceList>
+    <FieldList>
+        <Field>
+            <FieldName>gBCC</FieldName>
+            <FieldType>GestioneBeniCulturaliComune</FieldType>
+        </Field>
+        <Field>
+            <FieldName>stubGBCC</FieldName>
+            <FieldType>IGestioneBeniCulturaliComune</FieldType>
+        </Field>
+        <Field>
+            <FieldName>registry</FieldName>
+            <FieldType>Registry</FieldType>
+        </Field>
+    </FieldList>
+    <MethodList>
+        <Method>
+            <MethodName>main</MethodName>
+            <ReturnType>void</ReturnType>
+            <ParameterList>
+                <ParameterType>String[]</ParameterType>
+            </ParameterList>
+            <ThrowExceptionList>
+                <ExceptionType></ExceptionType>
+            </ThrowExceptionList>
+        </Method>
+    </MethodList>
+</Class>

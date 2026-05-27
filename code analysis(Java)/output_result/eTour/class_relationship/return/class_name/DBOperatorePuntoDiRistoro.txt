@@ -1,0 +1,4 @@
+DBOperatorePuntoDiRistoro boolean return
+DBOperatorePuntoDiRistoro boolean return
+DBOperatorePuntoDiRistoro boolean return
+DBOperatorePuntoDiRistoro BeanOperatorePuntoDiRistoro return

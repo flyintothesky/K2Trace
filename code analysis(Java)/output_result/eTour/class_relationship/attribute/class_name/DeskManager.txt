@@ -1,0 +1,13 @@
+DeskManager String attribute
+DeskManager JPopupMenu attribute
+DeskManager JMenuItem attribute
+DeskManager JMenuItem attribute
+DeskManager JMenuItem attribute
+DeskManager Vector attribute
+DeskManager JInternalFrame attribute
+DeskManager int attribute
+DeskManager int attribute
+DeskManager Default attribute
+DeskManager int attribute
+DeskManager int attribute
+DeskManager int attribute

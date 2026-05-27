@@ -1,0 +1,5 @@
+BeanPiatto int attribute
+BeanPiatto String attribute
+BeanPiatto double attribute
+BeanPiatto int attribute
+BeanPiatto long attribute

@@ -1,0 +1,1 @@
+BeanPreferenzeGeneriche Serializable implement

@@ -1,0 +1,7 @@
+<RelationList>
+    <RelationPair>
+        <Class1>DBTurista</Class1>
+        <Class2>IDBTurista</Class2>
+        <RelationType>implement</RelationType>
+    </RelationPair>
+</RelationList>

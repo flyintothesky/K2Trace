@@ -1,0 +1,12 @@
+<RelationList>
+    <RelationPair>
+        <Class1>Fuzzy</Class1>
+        <Class2>float</Class2>
+        <RelationType>return</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>Fuzzy</Class1>
+        <Class2>float</Class2>
+        <RelationType>return</RelationType>
+    </RelationPair>
+</RelationList>

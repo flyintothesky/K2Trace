@@ -1,0 +1,2 @@
+DBStatisticheLocalita String parameter
+DBStatisticheLocalita good parameter

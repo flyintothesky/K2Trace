@@ -1,0 +1,17 @@
+<RelationList>
+    <RelationPair>
+        <Class1>IGestioneBeniCulturaliComune</Class1>
+        <Class2>GestioneBeniCulturaliComune</Class2>
+        <RelationType>attribute</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>IGestioneBeniCulturaliComune</Class1>
+        <Class2>IGestioneBeniCulturaliComune</Class2>
+        <RelationType>attribute</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>IGestioneBeniCulturaliComune</Class1>
+        <Class2>Registry</Class2>
+        <RelationType>attribute</RelationType>
+    </RelationPair>
+</RelationList>

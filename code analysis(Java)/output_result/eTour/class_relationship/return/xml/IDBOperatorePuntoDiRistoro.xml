@@ -1,0 +1,22 @@
+<RelationList>
+    <RelationPair>
+        <Class1>IDBOperatorePuntoDiRistoro</Class1>
+        <Class2>boolean</Class2>
+        <RelationType>return</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>IDBOperatorePuntoDiRistoro</Class1>
+        <Class2>boolean</Class2>
+        <RelationType>return</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>IDBOperatorePuntoDiRistoro</Class1>
+        <Class2>boolean</Class2>
+        <RelationType>return</RelationType>
+    </RelationPair>
+    <RelationPair>
+        <Class1>IDBOperatorePuntoDiRistoro</Class1>
+        <Class2>BeanOperatorePuntoDiRistoro</Class2>
+        <RelationType>return</RelationType>
+    </RelationPair>
+</RelationList>

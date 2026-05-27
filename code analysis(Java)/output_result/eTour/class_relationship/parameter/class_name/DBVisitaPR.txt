@@ -1,0 +1,6 @@
+DBVisitaPR BeanVisitaPR parameter
+DBVisitaPR java.sql.Date parameter
+DBVisitaPR BeanVisitaPR parameter
+DBVisitaPR int parameter
+DBVisitaPR int parameter
+DBVisitaPR Connection parameter

@@ -1,0 +1,7 @@
+<RelationList>
+    <RelationPair>
+        <Class1>TestCase</Class1>
+        <Class2>TestoNewsRendererTest</Class2>
+        <RelationType>inherit</RelationType>
+    </RelationPair>
+</RelationList>

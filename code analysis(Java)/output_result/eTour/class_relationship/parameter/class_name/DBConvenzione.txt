@@ -1,0 +1,6 @@
+DBConvenzione int parameter
+DBConvenzione int parameter
+DBConvenzione BeanConvenzione parameter
+DBConvenzione BeanConvenzione parameter
+DBConvenzione int parameter
+DBConvenzione int parameter

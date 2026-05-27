@@ -1,0 +1,4 @@
+IGestionePuntiDiRistoroComune BeanPuntoDiRistoro return
+IGestionePuntiDiRistoroComune String[] return
+IGestionePuntiDiRistoroComune Integer return
+IGestionePuntiDiRistoroComune boolean return

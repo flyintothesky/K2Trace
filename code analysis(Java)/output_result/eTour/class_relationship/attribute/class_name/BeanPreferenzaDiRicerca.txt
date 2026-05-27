@@ -1,0 +1,3 @@
+BeanPreferenzaDiRicerca long attribute
+BeanPreferenzaDiRicerca int attribute
+BeanPreferenzaDiRicerca String attribute

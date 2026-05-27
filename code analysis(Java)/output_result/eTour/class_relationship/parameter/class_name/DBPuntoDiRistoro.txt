@@ -1,0 +1,12 @@
+DBPuntoDiRistoro int parameter
+DBPuntoDiRistoro BeanPuntoDiRistoro parameter
+DBPuntoDiRistoro BeanPuntoDiRistoro parameter
+DBPuntoDiRistoro String parameter
+DBPuntoDiRistoro BeanTag parameter
+DBPuntoDiRistoro Punto3D parameter
+DBPuntoDiRistoro double parameter
+DBPuntoDiRistoro appartenenzapr parameter
+DBPuntoDiRistoro puntodiristoro parameter
+DBPuntoDiRistoro puntodiristoro parameter
+DBPuntoDiRistoro appartenenzapr parameter
+DBPuntoDiRistoro puntodiristoro parameter

@@ -1,0 +1,7 @@
+IDBPuntoDiRistoro boolean return
+IDBPuntoDiRistoro boolean return
+IDBPuntoDiRistoro boolean return
+IDBPuntoDiRistoro BeanPuntoDiRistoro return
+IDBPuntoDiRistoro int return
+IDBPuntoDiRistoro BeanPuntoDiRistoro return
+IDBPuntoDiRistoro int return

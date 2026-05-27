@@ -1,0 +1,11 @@
+IDBPreferenzeDiRicerca boolean return
+IDBPreferenzeDiRicerca boolean return
+IDBPreferenzeDiRicerca BeanPreferenzaDiRicerca return
+IDBPreferenzeDiRicerca BeanPreferenzaDiRicerca return
+IDBPreferenzeDiRicerca BeanPreferenzaDiRicerca return
+IDBPreferenzeDiRicerca boolean return
+IDBPreferenzeDiRicerca boolean return
+IDBPreferenzeDiRicerca boolean return
+IDBPreferenzeDiRicerca boolean return
+IDBPreferenzeDiRicerca boolean return
+IDBPreferenzeDiRicerca boolean return

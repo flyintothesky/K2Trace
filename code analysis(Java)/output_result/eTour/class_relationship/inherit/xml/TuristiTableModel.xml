@@ -1,0 +1,7 @@
+<RelationList>
+    <RelationPair>
+        <Class1>TuristiTableModel</Class1>
+        <Class2>AbstractTableModel</Class2>
+        <RelationType>inherit</RelationType>
+    </RelationPair>
+</RelationList>

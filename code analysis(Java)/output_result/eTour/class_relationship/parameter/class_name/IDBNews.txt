@@ -1,0 +1,3 @@
+IDBNews BeanNews parameter
+IDBNews BeanNews parameter
+IDBNews int parameter

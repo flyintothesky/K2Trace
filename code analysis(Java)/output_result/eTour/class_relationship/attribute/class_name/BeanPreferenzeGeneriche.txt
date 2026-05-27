@@ -1,0 +1,6 @@
+BeanPreferenzeGeneriche long attribute
+BeanPreferenzeGeneriche int attribute
+BeanPreferenzeGeneriche int attribute
+BeanPreferenzeGeneriche String attribute
+BeanPreferenzeGeneriche String attribute
+BeanPreferenzeGeneriche int attribute
